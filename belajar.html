@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modul Pembelajaran TajwidKids</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR SEDERHANA ===== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">TajwidKids</a>
+      <nav class="nav-menu" style="display:flex; position:static; box-shadow:none; padding:0;">
+        <a href="index.html">← Kembali ke Beranda</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HEADER + DESKRIPSI ===== -->
+  <section class="learn-header">
+    <div class="container">
+      <h1>Modul Pembelajaran Interaktif TajwidKids</h1>
+      <p>Pilih bab petualangan di menu samping untuk mempelajari dasar-dasar ilmu Tajwid lengkap dengan contoh pelafalan, gambar ilustrasi, dan latihan interaktif.</p>
+    </div>
+  </section>
+
+  <div class="container learn-layout">
+
+    <!-- ===== SIDEBAR: DAFTAR BAB =====
+         Tambah bab: salin 1 tombol di sini + 1 <section class="panel"> di bawah
+         (data-panel pada tombol harus sama dengan id panel). -->
+    <aside>
+      <button class="sidebar-toggle" id="sidebar-toggle">☰ Daftar Bab</button>
+      <nav class="sidebar" id="sidebar" aria-label="Daftar bab">
+        <h2>Daftar Bab</h2>
+        <button class="bab-btn active" data-panel="panel-1">Bab 1: Huruf Hijaiyah</button>
+        <button class="bab-btn" data-panel="panel-2">Bab 2: Tanda Baca dan Waqaf</button>
+        <button class="bab-btn" data-panel="panel-3">Bab 3: Hukum Mad</button>
+        <button class="bab-btn" data-panel="panel-4">Bab 4: Nun Mati dan Tanwin</button>
+        <button class="bab-btn" data-panel="panel-5">Bab 5: Hukum Mim Sukun</button>
+      </nav>
+    </aside>
+
+    <!-- ===== AREA KONTEN: SATU PANEL PER BAB =====
+         Tiap panel berisi: Materi, Kuis, Game.
+         Teks "Segera hadir" (class="soon") bisa diganti saat konten sudah siap. -->
+    <main class="content" id="konten">
+
+    <!-- ===== PANEL Bab 1: Huruf Hijaiyah ===== -->
+    <section class="panel" id="panel-1">
+      <h2>Bab 1: Huruf Hijaiyah</h2>
+
+      <h3 class="sub-title"><span class="tag tag-materi">Materi</span> 29 Huruf Hijaiyah</h3>
+      <div class="embed-wrap">
+        <iframe loading="lazy" src="https://www.canva.com/design/DAHdncu5Emc/ZTNCRYw3DZR79c0LWAeduQ/watch?embed" title="Materi 29 Huruf Hijaiyah" allow="fullscreen" allowfullscreen></iframe>
+      </div>
+      <p style="margin-top:8px; font-size:0.85rem"><a href="https://www.canva.com/design/DAHdncu5Emc/ZTNCRYw3DZR79c0LWAeduQ/watch?utm_content=DAHdncu5Emc&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener"><u>Desain</u></a> oleh Mumtazu Ni'amih</p>
+
+      <h3 class="sub-title"><span class="tag tag-kuis">Kuis</span> Kuis Huruf Hijaiyah</h3>
+      <p>Kerjakan kuis ini di tab baru:</p>
+      <a class="btn btn-outline" href="https://forms.gle/gBUdeNmVJ1FcFQAh9" target="_blank" rel="noopener">Buka Kuis</a>
+
+      <h3 class="sub-title"><span class="tag tag-game">Game</span> Game Huruf Hijaiyah</h3>
+      <p>Mainkan game edukatif ini di tab baru:</p>
+      <a class="btn btn-primary" href="https://share.gemini.google/uHwFU8Ww9yIl" target="_blank" rel="noopener">Mainkan Game</a>
+    </section>
+
+    <!-- ===== PANEL Bab 2: Tanda Baca dan Waqaf ===== -->
+    <section class="panel" id="panel-2" hidden>
+      <h2>Bab 2: Tanda Baca dan Waqaf</h2>
+
+      <h3 class="sub-title"><span class="tag tag-materi">Materi</span> Harakat dan Tanda Waqaf</h3>
+      <h4 class="group-title">Materi Harakat (Tanda Baca)</h4>
+      <div class="video-item">
+        <h4>Harakat Dasar: Fathah, Kasrah, dan Dhammah</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/LOuZVvujF0M" title="Video Harakat Dasar: Fathah, Kasrah, dan Dhammah" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="video-item">
+        <h4>Tanwin</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/nUB21H1bilA" title="Video Tanwin" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="video-item">
+        <h4>Tasydid</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/gb-jONYuNzY" title="Video Tasydid" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="video-item">
+        <h4>Sukun</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/q5Ae0Hg_NYk" title="Video Sukun" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+      <h4 class="group-title">Materi Tanda Waqaf</h4>
+      <div class="video-item">
+        <h4>Waqaf Mu’annaqah</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/zkEjkXlUoDg" title="Video Waqaf Mu’annaqah" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="video-item">
+        <h4>Al-Washlu Aula</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/YvBNpZSaEFA" title="Video Al-Washlu Aula" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="video-item">
+        <h4>Al-Waqfu Aula</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/JqorTEZnPRg" title="Video Al-Waqfu Aula" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="video-item">
+        <h4>Waqaf Jaiz</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/qglzMCEC3S4" title="Video Waqaf Jaiz" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="video-item">
+        <h4>Waqaf Mamnu’</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/xFlVFS3XbN4" title="Video Waqaf Mamnu’" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="video-item">
+        <h4>Waqaf Lazim</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/ZCbw6ShxEqQ" title="Video Waqaf Lazim" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="video-item">
+        <h4>Saktah</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/Zy66ypjVCS4" title="Video Saktah" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <h3 class="sub-title"><span class="tag tag-kuis">Kuis</span> Kuis Tanda Baca dan Waqaf</h3>
+      <h4 class="group-title">Tanda Baca (Harakat)</h4>
+      <iframe class="form-frame" src="https://docs.google.com/forms/d/e/1FAIpQLSf_5lt8XQ1BsP4tZT223X5ULnGKADAiJEOSPe2Y6dLxpd7yDw/viewform?embedded=true" title="Tanda Baca (Harakat)" loading="lazy">Memuat…</iframe>
+      <p style="margin:10px 0">Formulir tidak tampil? Buka langsung:</p>
+      <a class="btn btn-outline" href="https://docs.google.com/forms/d/e/1FAIpQLSf_5lt8XQ1BsP4tZT223X5ULnGKADAiJEOSPe2Y6dLxpd7yDw/viewform" target="_blank" rel="noopener">Buka Kuis di Tab Baru</a>
+      <h4 class="group-title">Tanda Waqaf</h4>
+      <iframe class="form-frame" src="https://docs.google.com/forms/d/e/1FAIpQLSdhi4JQadq_CwsnXBFBfRBmt1mG0OWn-yfq_BaNVFNVL6STFA/viewform?embedded=true" title="Tanda Waqaf" loading="lazy">Memuat…</iframe>
+      <p style="margin:10px 0">Formulir tidak tampil? Buka langsung:</p>
+      <a class="btn btn-outline" href="https://docs.google.com/forms/d/e/1FAIpQLSdhi4JQadq_CwsnXBFBfRBmt1mG0OWn-yfq_BaNVFNVL6STFA/viewform" target="_blank" rel="noopener">Buka Kuis di Tab Baru</a>
+
+      <h3 class="sub-title"><span class="tag tag-game">Game</span> Game Tanda Baca dan Waqaf</h3>
+      <h4 class="group-title">Tanda Baca (Harakat)</h4>
+      <a class="btn btn-primary" href="https://share.gemini.google/tGvt8Dry34UN" target="_blank" rel="noopener">Mainkan Game</a>
+      <h4 class="group-title">Tanda Waqaf</h4>
+      <a class="btn btn-primary" href="https://share.gemini.google/lDCy2rrFhgK6" target="_blank" rel="noopener">Mainkan Game</a>
+    </section>
+
+    <!-- ===== PANEL Bab 3: Hukum Mad ===== -->
+    <section class="panel" id="panel-3" hidden>
+      <h2>Bab 3: Hukum Mad</h2>
+
+      <h3 class="sub-title"><span class="tag tag-materi">Materi</span> Pengantar Hukum Mad</h3>
+      <div class="video-item">
+        <h4>Penjelasan Umum Hukum Mad</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/2bWbJ55DSsU" title="Video Penjelasan Umum Hukum Mad" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="video-item">
+        <h4>Mad Thabi’i</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/mYAIGWvzEjs" title="Video Mad Thabi’i" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="video-item">
+        <h4>Mad Far’i</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/NM6R-3EpEQY" title="Video Mad Far’i" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="video-item">
+        <h4>Kesimpulan</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/54VLPz91a8c" title="Video Kesimpulan" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <h3 class="sub-title"><span class="tag tag-kuis">Kuis</span> Kuis Hukum Mad</h3>
+      <h4 class="group-title">Kuis Hukum Mad</h4>
+      <iframe class="form-frame" src="https://docs.google.com/forms/d/e/1FAIpQLSdjb66gOInqj7KPFxSzwchla_zA7s-VLrrEYdU1xjveLNnQGg/viewform?embedded=true" title="Kuis Hukum Mad" loading="lazy">Memuat…</iframe>
+      <p style="margin:10px 0">Formulir tidak tampil? Buka langsung:</p>
+      <a class="btn btn-outline" href="https://docs.google.com/forms/d/e/1FAIpQLSdjb66gOInqj7KPFxSzwchla_zA7s-VLrrEYdU1xjveLNnQGg/viewform" target="_blank" rel="noopener">Buka Kuis di Tab Baru</a>
+
+      <h3 class="sub-title"><span class="tag tag-game">Game</span> Game Hukum Mad</h3>
+      <h4 class="group-title">Game Hukum Mad</h4>
+      <a class="btn btn-primary" href="https://share.gemini.google/L6igrPvRCKdU" target="_blank" rel="noopener">Mainkan Game</a>
+    </section>
+
+    <!-- ===== PANEL Bab 4: Nun Mati dan Tanwin ===== -->
+    <section class="panel" id="panel-4" hidden>
+      <h2>Bab 4: Nun Mati dan Tanwin</h2>
+
+      <h3 class="sub-title"><span class="tag tag-materi">Materi</span> Izhar, Idgham, Iqlab, dan Ikhfa</h3>
+      <div class="video-item">
+        <h4>Izhar</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/-r1G0iiHc48" title="Video Izhar" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="video-item">
+        <h4>Idgham</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/ULSBaQOXPzs" title="Video Idgham" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="video-item">
+        <h4>Iqlab</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/L_e3Ahb6_sk" title="Video Iqlab" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="video-item">
+        <h4>Ikhfa</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/3gXl9JLiIFs" title="Video Ikhfa" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <h3 class="sub-title"><span class="tag tag-kuis">Kuis</span> Kuis Nun Mati dan Tanwin</h3>
+      <iframe class="form-frame" src="https://docs.google.com/forms/d/e/1FAIpQLSdE3yimkCmMjXwPiUKW0ku81hYUAvAvJyKP1LtrKyY3AnEG4A/viewform?embedded=true" title="Kuis Nun Mati dan Tanwin" loading="lazy">Memuat…</iframe>
+      <p style="margin-top:12px">Formulir tidak tampil? Buka langsung:</p>
+      <a class="btn btn-outline" href="https://docs.google.com/forms/d/e/1FAIpQLSdE3yimkCmMjXwPiUKW0ku81hYUAvAvJyKP1LtrKyY3AnEG4A/viewform?usp=dialog" target="_blank" rel="noopener">Buka Kuis di Tab Baru</a>
+
+      <h3 class="sub-title"><span class="tag tag-game">Game</span> Game Nun Mati dan Tanwin</h3>
+      <p>Mainkan game edukatif ini di tab baru:</p>
+      <a class="btn btn-primary" href="https://share.gemini.google/dEfyZfXgPfyB" target="_blank" rel="noopener">Mainkan Game</a>
+    </section>
+
+    <!-- ===== PANEL Bab 5: Hukum Mim Sukun ===== -->
+    <section class="panel" id="panel-5" hidden>
+      <h2>Bab 5: Hukum Mim Sukun</h2>
+
+      <h3 class="sub-title"><span class="tag tag-materi">Materi</span> Ikhfa Syafawi, Idgham Mimi, dan Idzhar Syafawi</h3>
+      <p>Hukum Mim Sukun terbagi menjadi 3, yaitu Ikhfa Syafawi, Idgham Mimi, dan Idzhar Syafawi.</p>
+      <div class="video-item">
+        <h4>Ikhfa Syafawi</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/goW6_5a_nec" title="Video Ikhfa Syafawi" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="video-item">
+        <h4>Idgham Mimi</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/MFORsh4DolU" title="Video Idgham Mimi" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="video-item">
+        <h4>Idzhar Syafawi</h4>
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube.com/embed/zYWAxdgFm5o" title="Video Idzhar Syafawi" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <h3 class="sub-title"><span class="tag tag-kuis">Kuis</span> Kuis Hukum Mim Sukun</h3>
+      <iframe class="form-frame" src="https://docs.google.com/forms/d/e/1FAIpQLSdgetx5A4IX_JZsYtuAX2vJ8q45Rpq4cPqNvu-fkjGdrnBEqg/viewform?embedded=true" title="Kuis Hukum Mim Sukun" loading="lazy">Memuat…</iframe>
+      <p style="margin-top:12px">Formulir tidak tampil? Buka langsung:</p>
+      <a class="btn btn-outline" href="https://docs.google.com/forms/d/e/1FAIpQLSdgetx5A4IX_JZsYtuAX2vJ8q45Rpq4cPqNvu-fkjGdrnBEqg/viewform" target="_blank" rel="noopener">Buka Kuis di Tab Baru</a>
+
+      <h3 class="sub-title"><span class="tag tag-game">Game</span> Game Hukum Mim Sukun</h3>
+      <p>Mainkan game edukatif ini di tab baru:</p>
+      <a class="btn btn-primary" href="https://share.gemini.google/Es0GN2TeDBVs" target="_blank" rel="noopener">Mainkan Game</a>
+    </section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <div class="container"><p>Us Squad &bull; Kelas Eksekutif / PAI &bull; 2026</p></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
